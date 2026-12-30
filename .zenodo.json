@@ -1,0 +1,29 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "My Chemical Romance in Multifield Inflation: How Much Can Linear Mixing Lift Boltzmann Suppression?",
+  "creators": [
+    {
+      "name": "Wang, Xiangwei",
+      "affiliation": "Department of Physics and HKUST Jockey Club Institute for Advanced Study, The Hong Kong University of Science and Technology"
+    },
+    {
+      "name": "Wang, Yi",
+      "affiliation": "Department of Physics and HKUST Jockey Club Institute for Advanced Study, The Hong Kong University of Science and Technology"
+    }
+  ],
+  "description": "<p>In de Sitter space with expansion rate $H$, we consider one shift-symmetric clock and other decaying entropy fields with constant masses and mixings. For positive squared sound speeds, analytic continuation pairs superpositions of incoming vacuum waves through a reflection matrix $S$. At frequency $\\mu H$, each singular value of $S$ multiplies the Boltzmann factor $e^{-\\pi\\mu}$ relating the late-time branch magnitudes of the two paired waves. Conversion between waves of unequal speeds can split these singular values. The frozen clock selects a single superposition of incoming waves. We show that a heavy mode overlaps with the clock only through interference between contributions with different singular values. At or above a mixing-dependent frequency threshold, the largest singular value sets a sharp bound on each overlap. Supposing that all entropy modes form pairs with late-time scaling exponents $3/2\\pm i\\mu_j$ for distinct $\\mu_j>0$, and the $3/2+i\\mu_j$ branch of each pair has positive canonical norm, if one mode saturates its bound, all other overlaps vanish. At unit sound speed, the fastest rotation in field space sets the largest singular value. For nonnegative bare squared masses, the clock overlap of the mode at the highest frequency $\\mu_{\\max}H$ of the full system falls at least as fast as $e^{-\\pi\\mu_{\\max}/2}$ for $\\mu_{\\max}\\gg1$ under the same set of assumptions.</p><p>The preprint and its figures are licensed under CC BY 4.0. The accompanying Lean source code and verification scripts in anc/ are licensed separately under the MIT License.</p>",
+  "keywords": [
+    "multifield inflation",
+    "Boltzmann suppression",
+    "de Sitter space",
+    "Lean 4",
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc"
+  ],
+  "language": "eng",
+  "version": "v1",
+  "access_right": "open",
+  "license": "cc-by-4.0"
+}

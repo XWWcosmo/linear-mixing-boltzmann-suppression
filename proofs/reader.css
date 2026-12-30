@@ -1,0 +1,31 @@
+body{font-size:16px}
+.wrap{width:min(94%,1500px)}.workspace{display:grid;grid-template-columns:290px minmax(0,1fr);gap:4%;padding:36px 0}
+.rail{align-self:start;position:sticky;top:96px;min-width:0}
+h1{font-size:35px;margin:5px 0 18px}
+.choices{display:flex;gap:20px;font-weight:550;color:var(--muted);border-bottom:1px solid var(--line)}
+.choices button{padding-bottom:7px;border-bottom:2px solid transparent}
+.choices [aria-pressed=true]{color:var(--sea);border-color:var(--sea)}
+input{margin:15px 0 12px;border:1px solid #b1c3bd;border-radius:4px;padding:8px 10px;width:100%;background:white}
+#results{overflow:auto;max-height:calc(100dvh - 325px);scrollbar-width:thin;min-height:145px}
+#results a{font:13px/1.35 "Liberation Mono",monospace;color:#31494f;display:block;overflow-wrap:anywhere;padding:8px 10px;border-left:2px solid transparent}
+#results a small{display:block;font:600 13px var(--sans);color:var(--sea)}
+#results a:hover,#results a[aria-current=true]{text-decoration:none;background:#e5efea;border-color:var(--sea);color:#004840}
+#results h4{margin:12px 0 6px}
+.work{min-width:0}.work h2{font:540 clamp(23px,3vw,38px)/1.1 var(--serif);letter-spacing:-.03em;overflow-wrap:anywhere;margin:6px 0 9px}
+#meta{color:var(--sea);font-size:14px;font-weight:600}
+#location{margin-bottom:16px;color:var(--muted)}
+#declaration{margin:0 0 14px}summary{font-weight:600;color:var(--sea)}
+.source{max-width:100%;border:1px solid #cdd8d4;background:white;border-radius:5px;overflow:hidden}
+.sourcehead{background:#f2f5f2;border-bottom:1px solid #d4dcd9;display:flex;justify-content:space-between;gap:12px;padding:10px 14px;align-items:center;font-size:14px}
+.sourcehead b{overflow-wrap:anywhere;font-weight:600}.sourcehead a{flex:none}
+#code{overflow:auto;height:clamp(290px,calc(100dvh - 380px),780px);min-height:320px;overscroll-behavior:contain}
+#lines{width:max-content;min-width:100%;font:14px/1.63 "DejaVu Sans Mono",monospace;padding:10px 0 70px}
+.line{white-space:pre;padding-right:16px;min-height:23px}
+.line a{display:inline-block;width:60px;padding-right:16px;text-align:right;color:#6c8086;font-size:12px;user-select:none}
+.line.here{background:#fff0d5;box-shadow:inset 3px 0 var(--clay)}
+.line.here a{color:var(--clay);font-weight:bold}
+.line b{color:#005e6b;font-weight:600}.line em{color:#697978}.line i{font-style:normal;color:#853f8c}
+pre{padding:14px;overflow:auto;font:13px/1.7 "DejaVu Sans Mono",monospace;background:#f4f4ed;max-height:50vh}
+.verify{margin:14px 0;font-size:15px}.verify p{max-width:85ch}
+@media(max-width:850px){.workspace{grid-template-columns:1fr;gap:24px;padding:18px 0 35px}.rail{position:static}h1{font-size:28px;margin:5px 0 12px}#results{max-height:130px;min-height:60px}#code{height:58vh}#lines{font-size:13px}.line a{width:41px;padding-right:9px}.work{scroll-margin-top:0}input{margin:9px 0}#meta{font-size:13px}}
+@media(max-width:450px){.bar nav{gap:8px}.bar nav .pdf{padding:6px}}

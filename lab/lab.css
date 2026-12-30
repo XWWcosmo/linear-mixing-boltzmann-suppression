@@ -1,0 +1,68 @@
+#figure-lab[hidden] {display:none}
+#figure-lab {
+  --fl-ink:#182c33;--fl-teal:#006e68;--fl-orange:#b64b27;--fl-rule:#ceddd9;
+  --fl-muted:#506467;--fl-tint:#e5f3ef;
+  display:block; margin:1.7rem 0 2.2rem; box-sizing:border-box; width:100%; min-width:0;
+  border:1px solid var(--fl-rule); border-top:3px solid var(--fl-teal);
+  padding:clamp(14px,3vw,25px); text-align:left; background:#fff; color:var(--fl-ink);
+  font:14px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-variant-numeric:tabular-nums; letter-spacing:normal; text-indent:0;
+  container-type:inline-size; container-name:amplitude;
+}
+#figure-lab *, #figure-lab *::before {box-sizing:border-box}
+#figure-lab .fl-head, #figure-lab .fl-actions, #figure-lab .fl-examples, #figure-lab .fl-actions label {
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;
+}
+#figure-lab .fl-head {align-items:flex-start; flex-wrap:nowrap}
+#figure-lab .fl-overline {
+  font-weight:700; font-size:11px; letter-spacing:.115em; color:var(--fl-teal); text-transform:uppercase;
+}
+#figure-lab .fl-heading {font:normal clamp(21px,4.2cqw,29px)/1.18 Georgia,serif; margin:4px 0 0; letter-spacing:-.02em}
+#figure-lab button {
+  display:inline-flex;align-items:center;justify-content:center;background:#fff; color:var(--fl-teal); border:1px solid #b4cdca;
+  border-radius:4px; font-family:inherit; font-size:13px; line-height:1.3; font-weight:600;
+  padding:7px 10px; cursor:pointer; box-shadow:none; white-space:nowrap; min-height:33px;
+}
+#figure-lab button:hover, #figure-lab button:focus, #figure-lab button[aria-pressed=true] {
+  background:var(--fl-tint); border-color:var(--fl-teal);
+}
+#figure-lab input:focus-visible, #figure-lab button:focus-visible {outline:2px solid var(--fl-orange);outline-offset:3px}
+#figure-lab sub{line-height:0;font-size:.76em;vertical-align:sub;position:static}
+#figure-lab .fl-readout {display:grid; grid-template-columns:repeat(4,1fr); margin:19px 0 12px; padding:13px 0; border-block:1px solid var(--fl-rule)}
+#figure-lab .fl-readout > div {display:grid;gap:3px;padding-left:clamp(6px,2.0cqw,17px);border-left:1px solid var(--fl-rule)}
+#figure-lab .fl-readout > div:first-child {border-left:none;padding-left:0}
+#figure-lab .fl-readout span {color:var(--fl-muted);font-size:clamp(12px,2.1cqw,14px)}
+#figure-lab .fl-readout b {font-size:clamp(20px,4cqw,28px); font-weight:500;line-height:1.2;letter-spacing:-.025em}
+#figure-lab .fl-readout > div:last-child span, #figure-lab #fl-amplitude {color:var(--fl-orange);font-weight:650}
+#figure-lab #fl-chart {display:block;width:100%;max-width:100%;margin:0;background:transparent;overflow:visible;cursor:crosshair;touch-action:pan-y;user-select:none}
+#figure-lab #fl-chart text {font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:var(--fl-muted);font-variant-numeric:tabular-nums}
+#figure-lab #fl-chart .fl-axis {font-size:13px;fill:var(--fl-ink);font-weight:550}
+#figure-lab .fl-legend {display:flex; align-items:center;justify-content:center;flex-wrap:wrap;gap:5px 22px;font-size:12px;color:var(--fl-muted);margin:2px auto 16px}
+#figure-lab .fl-legend span {white-space:nowrap}
+#figure-lab .fl-legend i {display:inline-block;vertical-align:middle;width:10px;height:10px;margin:-1px 6px 0 0; border-radius:50%}
+#figure-lab .fl-select {background:var(--fl-orange)}
+#figure-lab .fl-cross {background:#fff; border:2px solid var(--fl-teal)}
+#figure-lab .fl-legend .fl-shade {width:15px;background:var(--fl-tint);border:1px solid var(--fl-rule);border-radius:1px}
+#figure-lab .fl-controls {display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;padding:15px 0 12px;border-top:1px solid var(--fl-rule)}
+#figure-lab .fl-controls label {display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:5px; font-size:14px;min-width:0}
+#figure-lab .fl-controls output {font-weight:650;color:var(--fl-teal);font-size:16px}
+#figure-lab .fl-controls input {
+  grid-column:1/-1; width:100%; min-width:0; margin:0; accent-color:var(--fl-teal);cursor:pointer; height:24px;
+}
+#figure-lab .fl-actions label {cursor:pointer;font-size:13px;font-weight:600}
+#figure-lab .fl-actions input {width:16px;height:16px;margin:0;accent-color:var(--fl-teal)}
+#figure-lab .fl-examples {gap:6px;font-size:12px;color:var(--fl-muted)}
+#figure-lab .fl-examples span {margin-right:3px}
+#figure-lab .fl-note {margin-top:16px;font-size:13px;line-height:1.55;color:var(--fl-muted);text-align:left}
+#figure-lab #fl-range {color:var(--fl-ink);margin-bottom:3px}
+@container amplitude (max-width:520px) {
+  #figure-lab .fl-controls {grid-template-columns:1fr}
+  #figure-lab .fl-legend {gap:3px 13px}
+  #figure-lab .fl-actions {gap:13px}
+  #figure-lab .fl-readout {grid-template-columns:repeat(2,1fr);gap:12px 0}
+  #figure-lab .fl-readout > div:nth-child(3) {padding-left:0;border-left:none}
+  #figure-lab .fl-readout > div:nth-child(even) {padding-left:17px}
+  #figure-lab .fl-examples {justify-content:flex-start}
+  #figure-lab .fl-readout {margin-top:14px}
+}
+@media print{#figure-lab {display:none}}
