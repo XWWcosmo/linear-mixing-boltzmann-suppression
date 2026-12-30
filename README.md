@@ -2,6 +2,8 @@
 
 Xiangwei Wang and Yi Wang
 
+**[Version 1](https://github.com/XWWcosmo/linear-mixing-boltzmann-suppression/releases/tag/v1)** · 30 December 2026 · [DOI 10.5281/zenodo.25793714](https://doi.org/10.5281/zenodo.25793714)
+
 **[Read the interactive paper](https://xwwcosmo.github.io/linear-mixing-boltzmann-suppression/)** · [PDF](paper.pdf) · [Browse Lean proofs](anc/Nilpotent/) · [Theorem index](anc/STATEMENTS.md) · [Download ZIP](https://github.com/XWWcosmo/linear-mixing-boltzmann-suppression/archive/refs/heads/main.zip)
 
 Vary the parameters in Figure 5 and follow numbered equations to their Lean proofs. To read offline, extract the ZIP and open [index.html](index.html).
@@ -45,6 +47,6 @@ The [verification guide](anc/README.md) describes the pinned Lean 4.36.0 and Mat
 
 **Cross-listed subjects**  astro-ph.CO (Cosmology and Nongalactic Astrophysics), gr-qc (General Relativity and Quantum Cosmology)
 
-**Suggested citation**  Xiangwei Wang and Yi Wang, *My Chemical Romance in Multifield Inflation: How Much Can Linear Mixing Lift Boltzmann Suppression?*, [preprint and Lean proofs](https://github.com/XWWcosmo/linear-mixing-boltzmann-suppression).
+**Suggested citation**  Xiangwei Wang and Yi Wang (2026). *My Chemical Romance in Multifield Inflation: How Much Can Linear Mixing Lift Boltzmann Suppression?* Version 1. Zenodo. [https://doi.org/10.5281/zenodo.25793714](https://doi.org/10.5281/zenodo.25793714)
 
 **Licenses**  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the paper and figures. [MIT](anc/LICENSE) for the Lean code and verifier. See [licensing details](LICENSE.md).
